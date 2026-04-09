@@ -1,0 +1,19 @@
+# Entorno virtual
+.venv/
+
+# Variables de entorno (CRÍTICO)
+.env
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# Archivos temporales
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
